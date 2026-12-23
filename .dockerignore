@@ -49,3 +49,6 @@
 # Ignore Docker-related files
 /.dockerignore
 /Dockerfile*
+
+# Unrelated Python sub-project (specs and research); not part of the Rails image.
+/options-bot/

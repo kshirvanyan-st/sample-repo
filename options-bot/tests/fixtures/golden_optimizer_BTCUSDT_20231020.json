@@ -1,0 +1,119 @@
+{
+ "A_Q_only": {
+  "growth_bp": -0.0,
+  "worst": 0.0,
+  "im": 0.0,
+  "exp_pnl": {
+   "Q_market": 0.0
+  },
+  "legs": []
+ },
+ "B_P080": {
+  "growth_bp": 58.84,
+  "worst": -500.0,
+  "im": 4853.0,
+  "exp_pnl": {
+   "P_vol0.80": 63.44
+  },
+  "legs": [
+   {
+    "symbol": "BTC-231027-28000-P",
+    "side": "BUY",
+    "qty": 0.482
+   },
+   {
+    "symbol": "BTC-231027-30000-C",
+    "side": "SELL",
+    "qty": 0.482
+   },
+   {
+    "symbol": "BTC-231027-30000-P",
+    "side": "SELL",
+    "qty": 0.482
+   },
+   {
+    "symbol": "BTC-231027-32000-C",
+    "side": "BUY",
+    "qty": 0.482
+   }
+  ]
+ },
+ "C_P080_P095": {
+  "growth_bp": 21.26,
+  "worst": -500.01,
+  "im": 2658.0,
+  "exp_pnl": {
+   "P_vol0.80": 50.11,
+   "P_vol0.95": 24.95
+  },
+  "legs": [
+   {
+    "symbol": "BTC-231027-28000-P",
+    "side": "BUY",
+    "qty": 0.326
+   },
+   {
+    "symbol": "BTC-231027-29000-C",
+    "side": "BUY",
+    "qty": 0.089
+   },
+   {
+    "symbol": "BTC-231027-30000-P",
+    "side": "SELL",
+    "qty": 0.326
+   },
+   {
+    "symbol": "BTC-231027-31000-C",
+    "side": "SELL",
+    "qty": 0.269
+   },
+   {
+    "symbol": "BTC-231027-34000-C",
+    "side": "BUY",
+    "qty": 0.033
+   },
+   {
+    "symbol": "BTC-231027-36000-C",
+    "side": "BUY",
+    "qty": 0.147
+   }
+  ]
+ },
+ "D_unanimity_with_Q": {
+  "growth_bp": -0.0,
+  "worst": 0.0,
+  "im": 0.0,
+  "exp_pnl": {
+   "P_vol0.80": 0.0,
+   "P_vol0.95": 0.0,
+   "Q_market": 0.0
+  },
+  "legs": []
+ },
+ "E_arbitrage": {
+  "real_chain_profit": -0.0,
+  "injected": {
+   "raise_bid_of": "BTC-231027-28000-C",
+   "to": 2645.0,
+   "ask_to": 2695.0
+  },
+  "guaranteed_profit": 3471.61,
+  "q_violation": 667.21
+ },
+ "meta": {
+  "W0": 10000.0,
+  "fee": 0.00024,
+  "exercise_fee": 0.00015,
+  "max_loss_frac": 0.05,
+  "im_frac": 0.5,
+  "atm_iv": 0.393628,
+  "grid_points": 301,
+  "q_max_violation": 2.5,
+  "q_annualised_sd": 0.4818,
+  "quotes_improving_touch": {
+   "bid": 14,
+   "ask": 22
+  },
+  "realised_pnl_case_C": -221.74
+ }
+}
